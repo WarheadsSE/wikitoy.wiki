@@ -1,1 +1,1 @@
-Welcome to the wikitoy wiki!
+Welcome to the toy wiki!
